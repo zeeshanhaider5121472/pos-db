@@ -1,6 +1,6 @@
 {
   "v": 1,
-  "updatedAt": 1796120810544,
+  "updatedAt": 1796120851794,
   "shops": [
     {
       "cid": "SHOP01",
@@ -74,7 +74,7 @@
         "hash": "9301c163657cf9fd39fef263ecfc0917416058561e3f8eb769929e55cae60495"
       },
       "code": null,
-      "updatedAt": 1796120810475
+      "updatedAt": 1796120851794
     }
   ]
 }
