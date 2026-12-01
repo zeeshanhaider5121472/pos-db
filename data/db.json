@@ -1,6 +1,6 @@
 {
   "v": 1,
-  "updatedAt": 1796124161926,
+  "updatedAt": 1796124281685,
   "shops": [
     {
       "cid": "SHOP01",
@@ -75,6 +75,42 @@
       },
       "code": "eyJkIjp7ImNpZCI6IlNIT1AwMiIsImZwIjoiOTY2MjQzYzZjZTQwMWM4MjE0NTc5NjQxNzkwOGQ1YTIiLCJkc0hhc2giOiJhOGQwODk3ZTcwNjA4NGJmZDhiZjZjYmE5YWRlNzI3YmZiZWYxYTk4NmYzNzNmNjRjMjkzZDNkZDA2ZGU4OTA0IiwiaWF0IjoxNzk2MTI0MTYxODkzLCJwbGFuIjoibW9udGhseSIsInN0YXR1cyI6ImFjdGl2ZSIsImV4cCI6IjIwMjYtMTItMDIiLCJmZWF0dXJlcyI6eyJwb3MiOnRydWUsInByb2R1Y3RzIjp0cnVlLCJjdXN0b21lcnMiOnRydWUsInJlcG9ydHNCYXNpYyI6dHJ1ZSwicmVwb3J0c0FkdmFuY2VkIjp0cnVlLCJleHBvcnRzIjp0cnVlLCJ3aGF0c2FwcFJlY2VpcHQiOnRydWV9LCJicmFuZGluZyI6eyJzaG9wTmFtZSI6IlNIT1AwMiIsInNob3BOYW1lVXIiOiJTSE9QMDIiLCJhZGRyZXNzIjoiTGFob3JlIHJvYWQsIFNhcmdvZGhhIiwicGhvbmUiOiI0NTY3ODkxMjMiLCJmb290ZXJFbiI6IkV4Y2hhbmdlIHdpdGhpbiA3IGRheXMgd2l0aCByZWNlaXB0IiwiZm9vdGVyVXIiOiI3INiv2YYg2qnbkiDYp9mG2K/YsSDYsdiz24zYryDaqduSINiz2KfYqtq+INiq2KjYr9uM2YTbjCDZhdmF2qnZhiDbgduSIiwiY3VycmVuY3kiOiJScyIsInRheFJhdGUiOjAsInRheE5hbWUiOiJUYXgiLCJsb2dvVXJsIjoiIn19LCJzIjoiNWUxMjBjMDJlOWViMzFjYjExYzJhZjg5ODkyYTE1NTVhNDFkMWNmYTQ2YTI0YTI1OTcxYzJjNmI3OGVhOWFmYmFlNGEwNTkwYTkwODFhODI4MDlmMTBjNmM1M2IxNjgxZDM0MTZkMTExZTQ3YzVmMDFlNzk2OTMzZThjNGVmMDUifQ==",
       "updatedAt": 1796124161926
+    },
+    {
+      "cid": "SHOP03",
+      "status": "active",
+      "plan": "monthly",
+      "expiry": "1970-01-01",
+      "dsHash": "",
+      "fp": "",
+      "features": {
+        "pos": true,
+        "products": true,
+        "customers": true,
+        "reportsBasic": true,
+        "reportsAdvanced": true,
+        "exports": true,
+        "whatsappReceipt": true
+      },
+      "branding": {
+        "shopName": "SHOP03",
+        "shopNameUr": "SHOP03",
+        "address": "SHOP03",
+        "phone": "SHOP03",
+        "footerEn": "Exchange within 7 days with receipt",
+        "footerUr": "7 دن کے اندر رسید کے ساتھ تبدیلی ممکن ہے",
+        "currency": "Rs",
+        "taxRate": 0,
+        "taxName": "Tax",
+        "logoUrl": ""
+      },
+      "admin": {
+        "user": "shop03",
+        "salt": "2d63d5e37a4fada7449ef204ae599ac5",
+        "hash": "182c5f987a2162a222c20878717cfbe9c10b4d640120cb9eb5aec53b817ff7e0"
+      },
+      "code": null,
+      "updatedAt": 1796124281619
     }
   ]
 }
