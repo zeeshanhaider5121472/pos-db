@@ -1,6 +1,6 @@
 {
   "v": 1,
-  "updatedAt": 1796116937160,
+  "updatedAt": 1796120810544,
   "shops": [
     {
       "cid": "SHOP01",
@@ -39,6 +39,42 @@
       },
       "code": "eyJkIjp7ImNpZCI6IlNIT1AwMSIsImZwIjoiOTY2MjQzYzZjZTQwMWM4MjE0NTc5NjQxNzkwOGQ1YTIiLCJkc0hhc2giOiI4OWU1ODI4YjUxMDY3Y2NlZDQ2YWUzMmQyZTYwNWM2ZjRjZTE1MTNmZThjNzU3YjQ5ZjIwNmVhMTk0OGE1MzU4IiwiaWF0IjoxNzk2MTE2OTM3MTI4LCJwbGFuIjoibW9udGhseSIsInN0YXR1cyI6ImFjdGl2ZSIsImV4cCI6IjIwMjYtMTEtMjgiLCJmZWF0dXJlcyI6eyJkYXNoYm9hcmQiOnRydWUsInNldHRpbmdzIjp0cnVlLCJwb3MiOnRydWUsInByb2R1Y3RzIjp0cnVlLCJjdXN0b21lcnMiOnRydWUsInJlcG9ydHNCYXNpYyI6dHJ1ZSwicmVwb3J0c0FkdmFuY2VkIjp0cnVlLCJleHBvcnRzIjp0cnVlLCJ3aGF0c2FwcFJlY2VpcHQiOnRydWV9LCJicmFuZGluZyI6eyJzaG9wTmFtZSI6InRlc3RpZCIsInNob3BOYW1lVXIiOiJ0ZXN0aWQiLCJhZGRyZXNzIjoiIiwicGhvbmUiOiIxMzIxNDU2NDg4IiwiZm9vdGVyRW4iOiJFeGNoYW5nZSB3aXRoaW4gNyBkYXlzIHdpdGggcmVjZWlwdCIsImZvb3RlclVyIjoiNyDYr9mGINqp25Ig2KfZhtiv2LEg2LHYs9uM2K8g2qnbkiDYs9in2KraviDYqtio2K/bjNmE24wg2YXZhdqp2YYg24HbkiIsImN1cnJlbmN5IjoiUnMiLCJ0YXhSYXRlIjowLCJ0YXhOYW1lIjoiVGF4IiwibG9nb1VybCI6IiJ9fSwicyI6IjcxNDIyYmE1Nzg3NjBjZTM3NmJjYjM1MGM3MWRlNzRjM2U5MmIyZTU4YjZjY2I4MTRiYWI5MzYwNDk3YjliNTU2NzM3MDQ0ODBmYmUzODFiMTQ0ZGEyYTI5ZGFlODFmZjc5YTc1ODRlZDhjNzc2ZGMzZWRmZmU0N2M1Y2Y1YjA5In0=",
       "updatedAt": 1796116937160
+    },
+    {
+      "cid": "SHOP02",
+      "status": "active",
+      "plan": "monthly",
+      "expiry": "2026-12-02",
+      "dsHash": "",
+      "fp": "",
+      "features": {
+        "pos": true,
+        "products": true,
+        "customers": true,
+        "reportsBasic": true,
+        "reportsAdvanced": true,
+        "exports": true,
+        "whatsappReceipt": true
+      },
+      "branding": {
+        "shopName": "SHOP02",
+        "shopNameUr": "SHOP02",
+        "address": "Lahore road, Sargodha",
+        "phone": "456789123",
+        "footerEn": "Exchange within 7 days with receipt",
+        "footerUr": "7 دن کے اندر رسید کے ساتھ تبدیلی ممکن ہے",
+        "currency": "Rs",
+        "taxRate": 0,
+        "taxName": "Tax",
+        "logoUrl": ""
+      },
+      "admin": {
+        "user": "shop02",
+        "salt": "a831f3a596ba433dab6cd43e567876b5",
+        "hash": "9301c163657cf9fd39fef263ecfc0917416058561e3f8eb769929e55cae60495"
+      },
+      "code": null,
+      "updatedAt": 1796120810475
     }
   ]
 }
