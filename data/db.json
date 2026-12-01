@@ -1,14 +1,14 @@
 {
   "v": 1,
-  "updatedAt": 1796116923657,
+  "updatedAt": 1796116937160,
   "shops": [
     {
       "cid": "SHOP01",
       "status": "active",
       "plan": "monthly",
       "expiry": "2026-11-28",
-      "dsHash": "",
-      "fp": "8eeb37a1826c646f55678d414d9ccf62",
+      "dsHash": "89e5828b51067cced46ae32d2e605c6f4ce1513fe8c757b49f206ea1948a5358",
+      "fp": "966243c6ce401c82145796417908d5a2",
       "features": {
         "dashboard": true,
         "settings": true,
@@ -37,8 +37,8 @@
         "salt": "262fc20f972e817d217a9281e0baa331",
         "hash": "6e91ecf144a3ad5c58fdb4e578c3178735e505db463d9a1ff7f2734ffcc63534"
       },
-      "code": null,
-      "updatedAt": 1796116923657
+      "code": "eyJkIjp7ImNpZCI6IlNIT1AwMSIsImZwIjoiOTY2MjQzYzZjZTQwMWM4MjE0NTc5NjQxNzkwOGQ1YTIiLCJkc0hhc2giOiI4OWU1ODI4YjUxMDY3Y2NlZDQ2YWUzMmQyZTYwNWM2ZjRjZTE1MTNmZThjNzU3YjQ5ZjIwNmVhMTk0OGE1MzU4IiwiaWF0IjoxNzk2MTE2OTM3MTI4LCJwbGFuIjoibW9udGhseSIsInN0YXR1cyI6ImFjdGl2ZSIsImV4cCI6IjIwMjYtMTEtMjgiLCJmZWF0dXJlcyI6eyJkYXNoYm9hcmQiOnRydWUsInNldHRpbmdzIjp0cnVlLCJwb3MiOnRydWUsInByb2R1Y3RzIjp0cnVlLCJjdXN0b21lcnMiOnRydWUsInJlcG9ydHNCYXNpYyI6dHJ1ZSwicmVwb3J0c0FkdmFuY2VkIjp0cnVlLCJleHBvcnRzIjp0cnVlLCJ3aGF0c2FwcFJlY2VpcHQiOnRydWV9LCJicmFuZGluZyI6eyJzaG9wTmFtZSI6InRlc3RpZCIsInNob3BOYW1lVXIiOiJ0ZXN0aWQiLCJhZGRyZXNzIjoiIiwicGhvbmUiOiIxMzIxNDU2NDg4IiwiZm9vdGVyRW4iOiJFeGNoYW5nZSB3aXRoaW4gNyBkYXlzIHdpdGggcmVjZWlwdCIsImZvb3RlclVyIjoiNyDYr9mGINqp25Ig2KfZhtiv2LEg2LHYs9uM2K8g2qnbkiDYs9in2KraviDYqtio2K/bjNmE24wg2YXZhdqp2YYg24HbkiIsImN1cnJlbmN5IjoiUnMiLCJ0YXhSYXRlIjowLCJ0YXhOYW1lIjoiVGF4IiwibG9nb1VybCI6IiJ9fSwicyI6IjcxNDIyYmE1Nzg3NjBjZTM3NmJjYjM1MGM3MWRlNzRjM2U5MmIyZTU4YjZjY2I4MTRiYWI5MzYwNDk3YjliNTU2NzM3MDQ0ODBmYmUzODFiMTQ0ZGEyYTI5ZGFlODFmZjc5YTc1ODRlZDhjNzc2ZGMzZWRmZmU0N2M1Y2Y1YjA5In0=",
+      "updatedAt": 1796116937160
     }
   ]
 }
